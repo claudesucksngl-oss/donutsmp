@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "donuthud",
+	"version": "${version}",
+	"name": "Donut HUD",
+	"description": "Client-side DonutSMP-style item worth tooltips and sidebar scoreboard, with values you can edit using /dworth and /dboard.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/donuthud/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.donuthud.DonutHud"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
